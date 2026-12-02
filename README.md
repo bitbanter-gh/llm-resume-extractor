@@ -22,7 +22,7 @@ The final project of the BitBanter course **LLMs from Zero** (Ep 6). It's a smal
 ## 1. Try it free first (no key, no network)
 
 ```bash
-git clone https://github.com/BitBanter/llm-resume-extractor.git
+git clone https://github.com/bitbanter-gh/llm-resume-extractor.git
 cd llm-resume-extractor
 python3 -m unittest discover -s tests -v
 python3 extract.py samples/resumes.json --dry-run
