@@ -1,0 +1,7 @@
+Valid: 100.0% of 13   scored against expected: 13
+  name              100.0%
+  email             100.0%
+  years_experience   84.6%
+  skills             92.3%
+  current_title      61.5%
+Total cost: Rs 0.0957

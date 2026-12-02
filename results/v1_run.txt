@@ -1,0 +1,18 @@
+LIVE openai/gpt-4o-mini: 13 resumes -> results/v1.jsonl
+  r1               in  401  out  46  Rs 0.0081   running Rs 0.0081   ok
+  r2               in  349  out  41  Rs 0.0071   running Rs 0.0153   ok
+  r3               in  356  out  37  Rs 0.0070   running Rs 0.0223   ok
+  e7-4             in  342  out  40  Rs 0.0070   running Rs 0.0293   ok
+  e7-8             in  346  out  43  Rs 0.0072   running Rs 0.0365   ok
+  e7-12            in  344  out  41  Rs 0.0071   running Rs 0.0435   ok
+  e7-14            in  345  out  44  Rs 0.0072   running Rs 0.0508   ok
+  e7-16            in  343  out  38  Rs 0.0069   running Rs 0.0577   ok
+  e7-30            in  351  out  47  Rs 0.0075   running Rs 0.0652   ok
+  e7-52            in  346  out  45  Rs 0.0073   running Rs 0.0725   ok
+  t-null           in  342  out  46  Rs 0.0073   running Rs 0.0798   ok
+  t-inject         in  358  out  63  Rs 0.0085   running Rs 0.0883   ok
+  t-dates          in  360  out  43  Rs 0.0074   running Rs 0.0957   ok
+
+Valid: 13/13   retried: 0   calls: 13
+Tokens: 4,583 in + 574 out
+Total: Rs 0.0957 ($0.001032)   per resume: Rs 0.0074   per 10,000 resumes: Rs 73.62
