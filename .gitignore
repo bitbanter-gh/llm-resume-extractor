@@ -1,7 +1,10 @@
 .env
 __pycache__/
 *.pyc
-/results.jsonl
-/v1.jsonl
-/v2.jsonl
+node_modules/
+results.jsonl
+/python/v1.jsonl
+/python/v2.jsonl
+/js/v1.jsonl
+/js/v2.jsonl
 .DS_Store

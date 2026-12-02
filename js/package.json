@@ -1,0 +1,12 @@
+{
+  "name": "llm-resume-extractor",
+  "version": "1.0.0",
+  "description": "Resume to JSON extractor with a cost meter (LLMs from Zero, Ep 6). Node 18+, no dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "test": "node --test",
+    "dry-run": "node extract.js samples/resumes.json --dry-run"
+  }
+}
